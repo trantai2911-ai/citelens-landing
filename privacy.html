@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — CiteLens</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="./favicon-32x32.png">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="./index.html" class="brand">
+        <img src="./favicon-32x32.png" alt="CiteLens" width="28" height="28">
+        <span>CiteLens</span>
+      </a>
+      <a href="./index.html" class="btn btn-secondary btn-sm">&larr; Back to Home</a>
+    </div>
+  </header>
+
+  <main class="legal-wrap">
+    <h1>Privacy Policy</h1>
+    <p>Last updated: November 27, 2026</p>
+
+    <h2>1. Local-First, Zero-Tracking Architecture</h2>
+    <p>CiteLens is designed from the ground up to respect user and client privacy. All webpage audits (HTML inspection, JS rendering comparison, robots.txt parsing, llms.txt checks, and PDF generation) execute <strong>100% locally inside your browser</strong>.</p>
+    <ul>
+      <li>We <strong>never</strong> collect, store, transmit, or sell your browsing history.</li>
+      <li>We <strong>never</strong> upload audited webpage content, client URLs, or agency logos to external servers.</li>
+      <li>All audit history and White-Label agency settings are stored exclusively in your local browser via <code>chrome.storage.local</code>.</li>
+    </ul>
+
+    <h2>2. Minimal Browser Permissions Explained</h2>
+    <ul>
+      <li><strong><code>activeTab</code> &amp; <code>scripting</code>:</strong> Used strictly when you click the CiteLens toolbar icon to inspect the active webpage and perform same-origin checks for <code>/robots.txt</code>, <code>/llms.txt</code>, <code>/sitemap.xml</code>, and raw server HTML. CiteLens never runs background scripts on pages you do not explicitly audit.</li>
+      <li><strong><code>storage</code>:</strong> Used solely to save your local audit history, White-Label agency branding, and Pro license status on your device.</li>
+      <li><strong><code>https://api.polar.sh/*</code>:</strong> Used exclusively when Pro users activate, validate, or deactivate a paid Polar.sh license key.</li>
+    </ul>
+
+    <h2>3. Payment &amp; License Verification (Polar.sh)</h2>
+    <p>Payments and global tax compliance are processed by our Merchant of Record, <strong>Polar Software Inc. (Polar.sh)</strong>. CiteLens never sees or stores your credit card details. When you activate a Pro license key, the extension sends only your license key, our public organization ID, and a generic browser label (e.g., "Google Chrome on Windows") to Polar's public license validation API.</p>
+
+    <h2>4. Data Deletion</h2>
+    <p>You can clear all locally stored audit history and agency branding at any time from the "Agency / Pro" tab inside the extension, or by uninstalling CiteLens from your browser.</p>
+
+    <h2>5. Contact</h2>
+    <p>For privacy inquiries, please contact: <a href="mailto:trantai2911@gmail.com" style="color:#38bdf8;">trantai2911@gmail.com</a>.</p>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 CiteLens.</p>
+      <div class="footer-links">
+        <a href="./index.html">Home</a>
+        <a href="./terms.html">Terms &amp; Refund Policy</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

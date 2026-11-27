@@ -1,0 +1,13 @@
+# CiteLens — GEO, AEO & llms.txt AI Search Audit
+
+> CiteLens is a 100% local, privacy-first Chrome and Microsoft Edge browser extension that audits any webpage across 23 AI Search & Generative Engine Optimization (GEO) criteria, detects JavaScript rendering traps, inspects 10 AI crawlers in robots.txt, auto-drafts llms.txt, and exports White-Label PDF client reports for SEO agencies.
+
+- Official Website: https://citelens.app/
+- Privacy Policy: https://citelens.app/privacy.html
+- Terms & Refund Policy: https://citelens.app/terms.html
+
+## Pricing
+
+- **Free Forever ($0):** Full 23-point audit, JS rendering trap check, 10 AI bot matrix, auto-drafted llms.txt/robots.txt/JSON-LD, PDF export with CiteLens footer.
+- **Pro Lifetime ($29 one-time):** Full White-Label Agency PDF reports (custom logo, brand accent, CTA), Competitor GEO Matrix (up to 5 sites), Before vs After score diffs, Markdown & JSON export.
+- **Pro Monthly ($9/month):** All Pro features with flexible monthly billing via Polar.sh.
