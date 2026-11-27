@@ -2,9 +2,10 @@
 
 > CiteLens is a 100% local, privacy-first Chrome and Microsoft Edge browser extension that audits any webpage across 23 AI Search & Generative Engine Optimization (GEO) criteria, detects JavaScript rendering traps, inspects 10 AI crawlers in robots.txt, auto-drafts llms.txt, and exports White-Label PDF client reports for SEO agencies.
 
-- Official Website: https://citelens.app/
-- Privacy Policy: https://citelens.app/privacy.html
-- Terms & Refund Policy: https://citelens.app/terms.html
+- Official Website: https://trantai2911-ai.github.io/citelens-landing/
+- Privacy Policy: https://trantai2911-ai.github.io/citelens-landing/privacy.html
+- Terms & Refund Policy: https://trantai2911-ai.github.io/citelens-landing/terms.html
+- Support Email: trantai2911@gmail.com
 
 ## Pricing
 

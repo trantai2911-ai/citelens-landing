@@ -36,7 +36,7 @@
     ].join('\n');
 
     generated.robots = [
-      '# AI-Friendly robots.txt generated via CiteLens (https://citelens.app)',
+      '# AI-Friendly robots.txt generated via CiteLens (https://trantai2911-ai.github.io/citelens-landing/)',
       'User-agent: *',
       'Allow: /',
       '',

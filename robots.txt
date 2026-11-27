@@ -19,5 +19,5 @@ Allow: /
 User-agent: Google-Extended
 Allow: /
 
-Sitemap: https://citelens.app/sitemap.xml
-# AI Summary: https://citelens.app/llms.txt
+Sitemap: https://trantai2911-ai.github.io/citelens-landing/sitemap.xml
+# AI Summary: https://trantai2911-ai.github.io/citelens-landing/llms.txt
