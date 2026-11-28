@@ -1,14 +1,15 @@
-# CiteLens — GEO, AEO & llms.txt AI Search Audit
+# CiteLens — GEO & AI Search Agency Kit, Bulk CLI & Browser Extension
 
-> CiteLens is a 100% local, privacy-first Chrome and Microsoft Edge browser extension that audits any webpage across 23 AI Search & Generative Engine Optimization (GEO) criteria, detects JavaScript rendering traps, inspects 10 AI crawlers in robots.txt, auto-drafts llms.txt, and exports White-Label PDF client reports for SEO agencies.
+> CiteLens builds privacy-first Generative Engine Optimization (GEO) & Answer Engine Optimization (AEO) tools for technical SEOs, freelancers, and web agencies: a zero-dependency Bulk GEO Auditor CLI (500+ URLs), 10 industry llms.txt/robots.txt/JSON-LD packs, 2 importable n8n workflows, White-Label PDF client reports, a free online llms.txt generator, and a companion Chrome/Edge extension.
 
-- Official Website: https://trantai2911-ai.github.io/citelens-landing/
+- Official Website & Free Tool: https://trantai2911-ai.github.io/citelens-landing/
+- Buy GEO Agency Kit ($29 One-Time, Instant ZIP Download): https://buy.polar.sh/polar_cl_tLJ5BNViYs8YKAfuud7l7m6UnMbJ9jZ6mLk6t2wGXD2
 - Privacy Policy: https://trantai2911-ai.github.io/citelens-landing/privacy.html
 - Terms & Refund Policy: https://trantai2911-ai.github.io/citelens-landing/terms.html
 - Support Email: trantai2911@gmail.com
 
-## Pricing
+## Products & Pricing
 
-- **Free Forever ($0):** Full 23-point audit, JS rendering trap check, 10 AI bot matrix, auto-drafted llms.txt/robots.txt/JSON-LD, PDF export with CiteLens footer.
-- **Pro Lifetime ($29 one-time):** Full White-Label Agency PDF reports (custom logo, brand accent, CTA), Competitor GEO Matrix (up to 5 sites), Before vs After score diffs, Markdown & JSON export.
-- **Pro Monthly ($9/month):** All Pro features with flexible monthly billing via Polar.sh.
+- **Free Online Generator ($0):** Instant browser-based `/llms.txt` and AI-friendly `/robots.txt` generator with 1-click copy/download.
+- **CiteLens GEO & AI Search Agency Kit ($29 one-time):** Zero-dependency Node 18+ Bulk GEO Auditor CLI (RFC-9309 10 AI bots, Soft-404 `/llms.txt` detector, JS Rendering Trap check, JSON-LD validator, CSV/JSON/MD + White-Label A4 HTML/PDF reports), 10 industry GEO packs (30 files), 2 n8n monitoring/prospecting workflows, $497/$1,500/$3,500 proposal template, 6 cold outreach scripts, and 30-day agency delivery SOP. Commercial Agency License for unlimited client sites.
+- **CiteLens Extension Pro Lifetime ($29 one-time):** Companion Chrome/Edge extension Pro license key (3 seats) via Polar.sh.

@@ -179,6 +179,24 @@ code {
   gap: 18px;
 }
 
+.kit-media-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+
+.kit-img {
+  width: 100%;
+  height: auto;
+  border-radius: 14px;
+  border: 1px solid var(--border);
+  box-shadow: 0 12px 36px rgba(2, 6, 23, 0.5);
+}
+
+@media (max-width: 820px) {
+  .kit-media-grid { grid-template-columns: 1fr; }
+}
+
 .card {
   background: var(--surface);
   border: 1px solid var(--border);
