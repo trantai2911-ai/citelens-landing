@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — Talkdown AI Chat Exporter</title>
+  <meta name="description" content="Privacy Policy for Talkdown Chrome extension: 100% local processing, zero conversation uploads, minimal activeTab permissions.">
+  <link rel="canonical" href="https://trantai2911-ai.github.io/citelens-landing/talkdown/privacy.html">
+  <link rel="icon" type="image/png" sizes="32x32" href="./icon32.png">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="./index.html" class="brand">
+        <img src="./icon32.png" alt="Talkdown" width="28" height="28">
+        <span>Talkdown</span>
+      </a>
+      <a href="./index.html" class="btn btn-secondary btn-sm">&larr; Back to Talkdown</a>
+    </div>
+  </header>
+
+  <main class="legal-wrap">
+    <h1>Privacy Policy — Talkdown</h1>
+    <p><em>Effective Date: November 28, 2026</em></p>
+
+    <h2>1. Summary</h2>
+    <p>Talkdown processes your AI chat conversations <strong>100% locally</strong> inside your browser. We do not collect, transmit, store, log, or sell any conversation content, prompts, responses, or browsing history.</p>
+
+    <h2>2. Data Processing &amp; Storage</h2>
+    <ul>
+      <li><strong>Conversation DOM Reading:</strong> Only runs on demand when you explicitly click the Talkdown extension icon and trigger an export on the active tab.</li>
+      <li><strong>Local Storage:</strong> Talkdown stores only a temporary print payload in <code>chrome.storage.local</code> while opening the print view (deleted immediately after rendering) and your optional Pro license activation state.</li>
+    </ul>
+
+    <h2>3. Permissions Explained</h2>
+    <ul>
+      <li><code>activeTab</code> &amp; <code>scripting</code>: Used strictly when you open Talkdown to read messages on the currently active tab. Talkdown uses no persistent background content scripts and no broad host permissions.</li>
+      <li><code>storage</code>: Stores local extension settings and optional Pro license validation state on your device.</li>
+      <li><code>https://api.polar.sh/*</code>: Contacted exclusively when a user enters a Polar.sh Pro license key to activate, validate, or deactivate their license. No conversation data is ever sent to Polar.sh.</li>
+    </ul>
+
+    <h2>4. Third-Party Services</h2>
+    <p>Optional Pro purchases and license management are handled by <strong>Polar.sh</strong> as Merchant of Record. See <a href="https://polar.sh/legal/privacy" target="_blank" rel="noopener noreferrer" style="color:var(--accent);">Polar.sh Privacy Policy</a> for billing details.</p>
+
+    <h2>5. Contact</h2>
+    <p>Questions about Talkdown privacy or support? Contact <a href="mailto:trantai2911@gmail.com" style="color:var(--accent);">trantai2911@gmail.com</a>.</p>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Talkdown.</p>
+      <div class="footer-links">
+        <a href="./index.html">Home</a>
+        <a href="../terms.html">Terms</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
