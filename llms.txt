@@ -3,6 +3,7 @@
 > CiteLens builds privacy-first Generative Engine Optimization (GEO) & Answer Engine Optimization (AEO) tools for technical SEOs, freelancers, and web agencies: a zero-dependency Bulk GEO Auditor CLI (500+ URLs), 10 industry llms.txt/robots.txt/JSON-LD packs, 2 importable n8n workflows, White-Label PDF client reports, a free online llms.txt generator, and a companion Chrome/Edge extension.
 
 - Official Website & Free Tool: https://trantai2911-ai.github.io/citelens-landing/
+- Chrome Web Store Extension (Live Free + Pro): https://chromewebstore.google.com/detail/digdkkppehcbcbcoegephkocijhmmdlc
 - Free SEO, GEO, Markdown & n8n Tools Hub (6 Tools): https://trantai2911-ai.github.io/citelens-landing/tools/
 - n8n AI & SaaS Ops Workflow Pack ($29 One-Time, 10 JSONs): https://trantai2911-ai.github.io/citelens-landing/n8n-pack/ (Buy: https://buy.polar.sh/polar_cl_TPNc0j0nI9poxXfPtOI8Ow5vWQbca1qACUohO1KrGnH)
 - AI Search GitHub Action (Open-Source MIT): https://github.com/trantai2911-ai/ai-search-readiness-action
