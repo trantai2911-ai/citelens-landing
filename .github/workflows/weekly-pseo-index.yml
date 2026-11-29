@@ -1,0 +1,31 @@
+name: Weekly Top 50 SaaS pSEO Index
+
+on:
+  schedule:
+    - cron: '0 2 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-index:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: node scripts/test-pseo-builder.mjs
+      - run: node scripts/build-pseo-index.mjs
+      - name: Commit & push updated index
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index/ sitemap.xml
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(pseo): weekly Top 50 SaaS GEO index refresh"
+            git push
+          else
+            echo "No index changes this week."
+          fi
