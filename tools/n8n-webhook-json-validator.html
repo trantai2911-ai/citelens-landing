@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Free n8n Workflow JSON Validator &amp; Webhook $json Expression Extractor</title>
+  <meta name="description" content="Validate exported n8n workflow JSON files for broken node connections and accidental hardcoded API keys, or extract copy-paste {{ $json.* }} expressions from webhook payloads.">
+  <link rel="canonical" href="https://trantai2911-ai.github.io/citelens-landing/tools/n8n-webhook-json-validator.html">
+  <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32x32.png">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Free n8n Workflow JSON Validator &amp; $json Path Extractor">
+  <meta property="og:description" content="Inspect n8n workflow JSON graphs, catch leaked keys before sharing, and generate $json paths.">
+  <meta property="og:url" content="https://trantai2911-ai.github.io/citelens-landing/tools/n8n-webhook-json-validator.html">
+  <meta property="og:image" content="https://trantai2911-ai.github.io/citelens-landing/agency-kit-cover.png">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="./tools.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "n8n Workflow JSON Validator & Webhook Inspector",
+    "applicationCategory": "DeveloperApplication",
+    "operatingSystem": "Web",
+    "url": "https://trantai2911-ai.github.io/citelens-landing/tools/n8n-webhook-json-validator.html",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+  }
+  </script>
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="../index.html" class="brand"><img src="../favicon-32x32.png" alt="CiteLens" width="28" height="28"><span>CiteLens</span></a>
+      <nav class="nav-links">
+        <a href="./index.html">All Tools</a>
+        <a href="../n8n-pack/">n8n Ops Pack ($29)</a>
+        <a href="./jsonld-schema-generator.html">JSON-LD Generator</a>
+        <a href="../index.html">GEO Home</a>
+      </nav>
+      <a href="../n8n-pack/" class="btn btn-primary btn-sm">10 n8n Workflows — $29</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="tools-hero">
+      <div class="container">
+        <span class="eyebrow">Check Before Importing or Sharing · Catch Leaked Secrets</span>
+        <h1>n8n Workflow JSON Validator &amp; <code>$json</code> Inspector</h1>
+        <p>Paste an exported n8n workflow JSON to verify triggers, node connections, and secret hygiene—or paste any JSON webhook body to generate copy-paste <code>{{ $json.* }}</code> paths.</p>
+        <div class="tool-pills">
+          <a href="./robots-ai-tester.html" class="tool-pill">AI robots.txt Tester</a>
+          <a href="./llms-txt-validator.html" class="tool-pill">llms.txt Validator</a>
+          <a href="./jsonld-schema-generator.html" class="tool-pill">JSON-LD Generator</a>
+          <a href="./markdown-obsidian-converter.html" class="tool-pill">Obsidian Markdown</a>
+          <a href="./opengraph-meta-previewer.html" class="tool-pill">OpenGraph Previewer</a>
+          <a href="./n8n-webhook-json-validator.html" class="tool-pill active">n8n JSON Validator</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:10px;">
+      <div class="container">
+        <div class="tool-workspace">
+          <div class="tool-pane">
+            <h2>1. Paste n8n Workflow or Webhook Payload</h2>
+            <div class="tool-actions" style="margin-top:0;margin-bottom:10px;">
+              <button type="button" id="wfSampleBtn" class="btn btn-secondary btn-sm">Sample n8n Workflow</button>
+              <button type="button" id="payloadSampleBtn" class="btn btn-ghost btn-sm">Sample Webhook Payload</button>
+            </div>
+            <div class="field-row">
+              <textarea id="n8nInput" rows="13">{
+  "name": "Polar Order Notification",
+  "nodes": [
+    { "id": "1", "name": "Polar Webhook", "type": "n8n-nodes-base.webhook" },
+    { "id": "2", "name": "Format Payload", "type": "n8n-nodes-base.code" },
+    { "id": "3", "name": "Post to Slack", "type": "n8n-nodes-base.slack" }
+  ],
+  "connections": {
+    "Polar Webhook": { "main": [[{ "node": "Format Payload", "type": "main", "index": 0 }]] },
+    "Format Payload": { "main": [[{ "node": "Post to Slack", "type": "main", "index": 0 }]] }
+  }
+}</textarea>
+            </div>
+          </div>
+
+          <div class="tool-pane">
+            <h2>2. Inspection &amp; Expression Report</h2>
+            <div id="n8nStatus" class="status-banner status-ok">Inspecting...</div>
+            <pre id="n8nOut" class="code-output"></pre>
+          </div>
+        </div>
+
+        <div class="cta-box">
+          <div>
+            <h3>Skip Building From Scratch: 10 Production n8n AI &amp; SaaS Workflows</h3>
+            <p>Get our validated <strong>n8n AI &amp; SaaS Ops Workflow Pack ($29)</strong>: Polar/Stripe checkout alerts, AI support triage, uptime monitors, GEO site checks, and CRM sync JSONs ready to import.</p>
+          </div>
+          <a href="../n8n-pack/" class="btn btn-primary btn-sm">View 10 Workflows — $29</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 CiteLens GEO Studio.</p>
+      <div class="footer-links"><a href="./index.html">All 6 Tools</a><a href="../n8n-pack/">n8n Pack</a><a href="../privacy.html">Privacy</a></div>
+    </div>
+  </footer>
+
+  <script src="./tools-core.js"></script>
+  <script>
+    (function () {
+      const T = window.CiteLensTools;
+      const inEl = document.getElementById('n8nInput');
+      const statusEl = document.getElementById('n8nStatus');
+      const outEl = document.getElementById('n8nOut');
+
+      function render() {
+        const res = T.inspectN8nWorkflow(inEl.value);
+        if (!res.validJson) {
+          statusEl.className = 'status-banner status-err';
+          statusEl.textContent = 'Invalid JSON: ' + res.error;
+          outEl.textContent = res.error;
+          return;
+        }
+        const hasIssues = (res.brokenLinks && res.brokenLinks.length) || (res.secretWarnings && res.secretWarnings.length);
+        statusEl.className = 'status-banner ' + (hasIssues ? 'status-warn' : 'status-ok');
+
+        if (res.mode === 'n8n-workflow') {
+          statusEl.textContent = 'n8n Workflow: "' + res.name + '" — ' + res.nodeCount + ' nodes, ' + res.brokenLinks.length + ' broken links, ' + res.secretWarnings.length + ' secret warnings.';
+          const lines = [
+            'Triggers: ' + (res.triggers.length ? res.triggers.join(', ') : 'None detected'),
+            'Broken connections: ' + (res.brokenLinks.length ? res.brokenLinks.join('; ') : 'None (graph intact)'),
+            'Security check: ' + (res.secretWarnings.length ? res.secretWarnings.join('; ') : 'Clean (no hardcoded tokens detected)'),
+            'External URLs: ' + (res.urls.length ? res.urls.join(', ') : 'None'),
+            '',
+            'NODES:'
+          ];
+          res.nodeTypes.forEach(function (n, idx) { lines.push('  ' + (idx + 1) + '. ' + n.name + ' [' + n.type + ']'); });
+          outEl.textContent = lines.join('\n');
+        } else {
+          statusEl.textContent = 'Webhook JSON Payload — Extracted ' + res.expressions.length + ' n8n $json expressions.';
+          outEl.textContent = (res.secretWarnings.length ? 'WARNINGS: ' + res.secretWarnings.join('; ') + '\n\n' : '') + 'N8N EXPRESSIONS:\n' + res.expressions.join('\n');
+        }
+      }
+
+      inEl.addEventListener('input', render);
+      document.getElementById('wfSampleBtn').addEventListener('click', function () {
+        inEl.value = JSON.stringify({
+          name: 'Polar Order Notification',
+          nodes: [
+            { id: '1', name: 'Polar Webhook', type: 'n8n-nodes-base.webhook' },
+            { id: '2', name: 'Format Payload', type: 'n8n-nodes-base.code' },
+            { id: '3', name: 'Post to Slack', type: 'n8n-nodes-base.slack' }
+          ],
+          connections: {
+            'Polar Webhook': { main: [[{ node: 'Format Payload', type: 'main', index: 0 }]] },
+            'Format Payload': { main: [[{ node: 'Post to Slack', type: 'main', index: 0 }]] }
+          }
+        }, null, 2);
+        render();
+      });
+      document.getElementById('payloadSampleBtn').addEventListener('click', function () {
+        inEl.value = JSON.stringify({ event: 'order.paid', amount: 2900, currency: 'usd', customer: { email: 'buyer@acme.io', country: 'US' }, items: [{ name: 'n8n Ops Pack', qty: 1 }] }, null, 2);
+        render();
+      });
+      render();
+    })();
+  </script>
+</body>
+</html>

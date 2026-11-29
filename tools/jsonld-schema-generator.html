@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Free JSON-LD Schema Generator (SoftwareApplication, Organization, FAQPage) — CiteLens</title>
+  <meta name="description" content="Generate clean schema.org JSON-LD markup for SoftwareApplication, Organization with sameAs links, FAQPage, and LocalBusiness for ChatGPT, Perplexity &amp; Google rich results.">
+  <link rel="canonical" href="https://trantai2911-ai.github.io/citelens-landing/tools/jsonld-schema-generator.html">
+  <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32x32.png">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Free JSON-LD Schema Generator for GEO &amp; SEO — CiteLens">
+  <meta property="og:description" content="Generate valid SoftwareApplication, Organization, FAQPage, and LocalBusiness JSON-LD in seconds.">
+  <meta property="og:url" content="https://trantai2911-ai.github.io/citelens-landing/tools/jsonld-schema-generator.html">
+  <meta property="og:image" content="https://trantai2911-ai.github.io/citelens-landing/agency-kit-cover.png">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="./tools.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "CiteLens Free JSON-LD Schema Generator",
+    "applicationCategory": "DeveloperApplication",
+    "operatingSystem": "Web",
+    "url": "https://trantai2911-ai.github.io/citelens-landing/tools/jsonld-schema-generator.html",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+  }
+  </script>
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="../index.html" class="brand"><img src="../favicon-32x32.png" alt="CiteLens" width="28" height="28"><span>CiteLens</span></a>
+      <nav class="nav-links">
+        <a href="./index.html">All Tools</a>
+        <a href="./robots-ai-tester.html">AI robots.txt</a>
+        <a href="./llms-txt-validator.html">llms.txt Validator</a>
+        <a href="./opengraph-meta-previewer.html">OpenGraph Previewer</a>
+      </nav>
+      <a href="https://buy.polar.sh/polar_cl_tLJ5BNViYs8YKAfuud7l7m6UnMbJ9jZ6mLk6t2wGXD2" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Agency Kit — $29</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="tools-hero">
+      <div class="container">
+        <span class="eyebrow">Entity Authority &amp; Rich Snippets · Instant Copy</span>
+        <h1>JSON-LD Schema Generator for AI Search</h1>
+        <p>Many SaaS homepages fail technical GEO checks simply because they lack structured <code>Organization</code>, <code>sameAs</code>, or <code>SoftwareApplication</code> JSON-LD.</p>
+        <div class="tool-pills">
+          <a href="./robots-ai-tester.html" class="tool-pill">AI robots.txt Tester</a>
+          <a href="./llms-txt-validator.html" class="tool-pill">llms.txt Validator</a>
+          <a href="./jsonld-schema-generator.html" class="tool-pill active">JSON-LD Generator</a>
+          <a href="./markdown-obsidian-converter.html" class="tool-pill">Obsidian Markdown</a>
+          <a href="./opengraph-meta-previewer.html" class="tool-pill">OpenGraph Previewer</a>
+          <a href="./n8n-webhook-json-validator.html" class="tool-pill">n8n JSON Validator</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:10px;">
+      <div class="container">
+        <div class="tool-workspace">
+          <div class="tool-pane">
+            <h2>1. Entity Details</h2>
+            <div class="field-row">
+              <label for="schemaType">Schema Type</label>
+              <select id="schemaType">
+                <option value="SoftwareApplication">SoftwareApplication (SaaS / Tools)</option>
+                <option value="Organization">Organization (Company &amp; sameAs)</option>
+                <option value="FAQPage">FAQPage (Q&amp;A Pairs)</option>
+                <option value="LocalBusiness">LocalBusiness</option>
+              </select>
+            </div>
+            <div class="field-row">
+              <label for="nameInput">Name / Brand</label>
+              <input id="nameInput" type="text" value="Acme Analytics">
+            </div>
+            <div class="field-row">
+              <label for="urlInput">Canonical Website URL</label>
+              <input id="urlInput" type="url" value="https://acme.example.com/">
+            </div>
+            <div class="field-row">
+              <label for="descInput">Description</label>
+              <input id="descInput" type="text" value="Privacy-first web analytics platform for SaaS teams.">
+            </div>
+            <div class="field-row" id="priceRow">
+              <label for="priceInput">Price (USD)</label>
+              <input id="priceInput" type="text" value="29">
+            </div>
+            <div class="field-row" id="sameAsRow">
+              <label for="sameAsInput">sameAs Entity URLs (comma or newline separated)</label>
+              <textarea id="sameAsInput" rows="3">https://github.com/acme
+https://www.linkedin.com/company/acme</textarea>
+            </div>
+            <div class="field-row" id="faqRow" style="display:none;">
+              <label for="faqInput">FAQ Lines (Format: Question | Answer per line)</label>
+              <textarea id="faqInput" rows="4">What does Acme Analytics measure?|Page views, conversions, and referral sources without cookies.
+Is there a free plan?|Yes, up to 10,000 monthly events.</textarea>
+            </div>
+          </div>
+
+          <div class="tool-pane">
+            <h2>2. Ready-to-Paste <code>&lt;script&gt;</code> Tag</h2>
+            <div id="jsonStatus" class="status-banner status-ok">Valid JSON-LD generated.</div>
+            <pre id="jsonOut" class="code-output"></pre>
+            <div class="tool-actions">
+              <button type="button" id="copyScriptBtn" class="btn btn-primary btn-sm">Copy &lt;script&gt; Tag</button>
+              <button type="button" id="copyRawBtn" class="btn btn-secondary btn-sm">Copy Raw JSON</button>
+              <button type="button" id="dlBtn" class="btn btn-ghost btn-sm">Download schema.jsonld</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="cta-box">
+          <div>
+            <h3>Want 10 Complete Industry GEO Packs (SaaS, Legal, Healthcare, E-Commerce)?</h3>
+            <p>Each pack in the <strong>CiteLens GEO Agency Kit ($29)</strong> ships pre-validated <code>llms.txt</code>, <code>robots.txt</code>, and <code>schema.jsonld</code> files plus a Bulk CLI scanner.</p>
+          </div>
+          <a href="https://buy.polar.sh/polar_cl_tLJ5BNViYs8YKAfuud7l7m6UnMbJ9jZ6mLk6t2wGXD2" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Get Agency Kit — $29</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 CiteLens GEO Studio.</p>
+      <div class="footer-links"><a href="./index.html">All 6 Tools</a><a href="../index.html">Home</a><a href="../privacy.html">Privacy</a></div>
+    </div>
+  </footer>
+
+  <script src="./tools-core.js"></script>
+  <script src="./tools-ui.js"></script>
+  <script>
+    (function () {
+      const T = window.CiteLensTools;
+      const UI = window.CiteLensToolUI;
+      const typeEl = document.getElementById('schemaType');
+      const nameEl = document.getElementById('nameInput');
+      const urlEl = document.getElementById('urlInput');
+      const descEl = document.getElementById('descInput');
+      const priceEl = document.getElementById('priceInput');
+      const sameAsEl = document.getElementById('sameAsInput');
+      const faqEl = document.getElementById('faqInput');
+      const outEl = document.getElementById('jsonOut');
+      let lastRes = { json: '{}', scriptTag: '' };
+
+      function render() {
+        const t = typeEl.value;
+        document.getElementById('faqRow').style.display = t === 'FAQPage' ? 'block' : 'none';
+        document.getElementById('priceRow').style.display = t === 'SoftwareApplication' ? 'block' : 'none';
+        document.getElementById('sameAsRow').style.display = t === 'FAQPage' ? 'none' : 'block';
+        lastRes = T.buildJsonLdSchema({
+          type: t,
+          name: nameEl.value,
+          url: urlEl.value,
+          description: descEl.value,
+          price: priceEl.value,
+          sameAs: sameAsEl.value,
+          faqRaw: faqEl.value
+        });
+        outEl.textContent = lastRes.scriptTag;
+      }
+
+      [typeEl, nameEl, urlEl, descEl, priceEl, sameAsEl, faqEl].forEach(function (el) {
+        el.addEventListener('input', render);
+        el.addEventListener('change', render);
+      });
+      document.getElementById('copyScriptBtn').addEventListener('click', function (e) { UI.copyText(lastRes.scriptTag, e.target); });
+      document.getElementById('copyRawBtn').addEventListener('click', function (e) { UI.copyText(lastRes.json, e.target); });
+      document.getElementById('dlBtn').addEventListener('click', function () { UI.downloadFile('schema.jsonld', lastRes.json, 'application/ld+json'); });
+      render();
+    })();
+  </script>
+</body>
+</html>

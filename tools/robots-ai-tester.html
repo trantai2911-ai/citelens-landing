@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Free AI Crawler robots.txt Tester (GPTBot, ClaudeBot, PerplexityBot) — CiteLens</title>
+  <meta name="description" content="Test your robots.txt against 10 AI crawlers including GPTBot, OAI-SearchBot, ClaudeBot, PerplexityBot &amp; Google-Extended using RFC-9309 longest-match rules—plus generate an AI-friendly robots.txt.">
+  <link rel="canonical" href="https://trantai2911-ai.github.io/citelens-landing/tools/robots-ai-tester.html">
+  <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32x32.png">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Free AI Crawler robots.txt Tester — CiteLens">
+  <meta property="og:description" content="Check if GPTBot, ClaudeBot, PerplexityBot, and OAI-SearchBot can crawl your site under RFC-9309 longest-match rules.">
+  <meta property="og:url" content="https://trantai2911-ai.github.io/citelens-landing/tools/robots-ai-tester.html">
+  <meta property="og:image" content="https://trantai2911-ai.github.io/citelens-landing/agency-kit-cover.png">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="./tools.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "CiteLens Free AI Bot robots.txt Tester",
+    "applicationCategory": "DeveloperApplication",
+    "operatingSystem": "Web",
+    "url": "https://trantai2911-ai.github.io/citelens-landing/tools/robots-ai-tester.html",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Which AI crawlers matter most for ChatGPT Search, Claude, and Perplexity?",
+        "acceptedAnswer": { "@type": "Answer", "text": "OAI-SearchBot and ChatGPT-User handle OpenAI search indexing and live browsing, PerplexityBot handles Perplexity citations, and ClaudeBot handles Anthropic indexing." }
+      },
+      {
+        "@type": "Question",
+        "name": "How are conflicting Allow and Disallow lines resolved?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Per RFC-9309, the longest matching path pattern wins, and Allow overrides Disallow if both patterns have equal length." }
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="../index.html" class="brand"><img src="../favicon-32x32.png" alt="CiteLens" width="28" height="28"><span>CiteLens</span></a>
+      <nav class="nav-links">
+        <a href="./index.html">All Tools</a>
+        <a href="./llms-txt-validator.html">llms.txt Validator</a>
+        <a href="./jsonld-schema-generator.html">JSON-LD Generator</a>
+        <a href="../index.html#agency-kit">Agency Kit ($29)</a>
+      </nav>
+      <a href="https://buy.polar.sh/polar_cl_tLJ5BNViYs8YKAfuud7l7m6UnMbJ9jZ6mLk6t2wGXD2" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Agency Kit — $29</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="tools-hero">
+      <div class="container">
+        <span class="eyebrow">RFC-9309 Compliant · 10 Major AI Bots · 100% Local</span>
+        <h1>AI Crawler <code>robots.txt</code> Tester &amp; Generator</h1>
+        <p>Check whether ChatGPT Search, Perplexity, Claude, and Google Gemini crawlers are accidentally blocked before your next SEO deployment.</p>
+        <div class="tool-pills">
+          <a href="./robots-ai-tester.html" class="tool-pill active">AI robots.txt Tester</a>
+          <a href="./llms-txt-validator.html" class="tool-pill">llms.txt Validator</a>
+          <a href="./jsonld-schema-generator.html" class="tool-pill">JSON-LD Generator</a>
+          <a href="./markdown-obsidian-converter.html" class="tool-pill">Obsidian Markdown</a>
+          <a href="./opengraph-meta-previewer.html" class="tool-pill">OpenGraph Previewer</a>
+          <a href="./n8n-webhook-json-validator.html" class="tool-pill">n8n JSON Validator</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:10px;">
+      <div class="container">
+        <div class="tool-workspace">
+          <div class="tool-pane">
+            <h2>1. Paste <code>robots.txt</code> <button type="button" id="presetBtn" class="btn btn-secondary btn-sm">Load Mixed Sample</button></h2>
+            <div class="field-row">
+              <label for="robotsInput">robots.txt Contents</label>
+              <textarea id="robotsInput" rows="12">User-agent: *
+Disallow: /private/
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Disallow: /</textarea>
+            </div>
+            <div class="field-row">
+              <label for="pathInput">Target Path to Test</label>
+              <input id="pathInput" type="text" value="/docs/getting-started">
+            </div>
+            <div class="field-row">
+              <label for="siteUrlInput">Website URL (for AI-Safe Template Generator)</label>
+              <input id="siteUrlInput" type="url" value="https://example.com">
+            </div>
+            <div class="tool-actions">
+              <button type="button" id="runBtn" class="btn btn-primary btn-sm">Evaluate 10 AI Bots</button>
+              <button type="button" id="genBtn" class="btn btn-secondary btn-sm">Generate AI-Safe robots.txt</button>
+              <button type="button" id="copyBtn" class="btn btn-ghost btn-sm">Copy AI-Safe Template</button>
+            </div>
+          </div>
+
+          <div class="tool-pane">
+            <h2>2. Crawler Access Matrix</h2>
+            <div id="summaryBanner" class="status-banner status-ok">Loading evaluation...</div>
+            <table class="bot-table">
+              <thead>
+                <tr><th>Bot</th><th>Role</th><th>Status</th><th>Matched Rule</th></tr>
+              </thead>
+              <tbody id="botRows"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="cta-box">
+          <div>
+            <h3>Need to Audit 500+ Live URLs Across Clients &amp; CI/CD?</h3>
+            <p>Use the free <a href="https://github.com/trantai2911-ai/ai-search-readiness-action" target="_blank" rel="noopener" style="color:var(--accent);">AI Search GitHub Action</a> in CI or download the <strong>CiteLens GEO Agency Kit ($29)</strong> for Bulk CSV/JSON audits, 10 industry kits &amp; White-Label client PDFs.</p>
+          </div>
+          <a href="https://buy.polar.sh/polar_cl_tLJ5BNViYs8YKAfuud7l7m6UnMbJ9jZ6mLk6t2wGXD2" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Get Agency Kit — $29</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 CiteLens GEO Studio.</p>
+      <div class="footer-links"><a href="./index.html">All 6 Tools</a><a href="../index.html">Home</a><a href="../privacy.html">Privacy</a></div>
+    </div>
+  </footer>
+
+  <script src="./tools-core.js"></script>
+  <script src="./tools-ui.js"></script>
+  <script>
+    (function () {
+      const T = window.CiteLensTools;
+      const UI = window.CiteLensToolUI;
+      const robotsEl = document.getElementById('robotsInput');
+      const pathEl = document.getElementById('pathInput');
+      const urlEl = document.getElementById('siteUrlInput');
+      const bannerEl = document.getElementById('summaryBanner');
+      const rowsEl = document.getElementById('botRows');
+
+      function render() {
+        const res = T.evaluateAiBots(robotsEl.value, pathEl.value);
+        bannerEl.className = 'status-banner ' + (res.blockedCount === 0 ? 'status-ok' : res.allowedCount >= 6 ? 'status-warn' : 'status-err');
+        bannerEl.textContent = res.allowedCount + ' / ' + res.total + ' AI crawlers allowed on "' + (pathEl.value || '/') + '" (' + res.blockedCount + ' blocked).';
+        rowsEl.innerHTML = res.results.map(function (r) {
+          const pill = r.allowed ? '<span class="pill-pass">ALLOWED</span>' : '<span class="pill-block">BLOCKED</span>';
+          return '<tr><td><strong>' + UI.escHtml(r.bot) + '</strong></td><td>' + UI.escHtml(r.owner) + '</td><td>' + pill + '</td><td><code>' + UI.escHtml(r.matchedRule) + '</code></td></tr>';
+        }).join('');
+      }
+
+      document.getElementById('runBtn').addEventListener('click', render);
+      robotsEl.addEventListener('input', render);
+      pathEl.addEventListener('input', render);
+      document.getElementById('genBtn').addEventListener('click', function () {
+        robotsEl.value = T.generateAiSafeRobots(urlEl.value);
+        render();
+      });
+      document.getElementById('copyBtn').addEventListener('click', function (e) {
+        UI.copyText(T.generateAiSafeRobots(urlEl.value), e.target);
+      });
+      document.getElementById('presetBtn').addEventListener('click', function () {
+        robotsEl.value = 'User-agent: *\nDisallow: /admin/\nAllow: /\n\nUser-agent: CCBot\nDisallow: /\n\nUser-agent: OAI-SearchBot\nAllow: /\n\nUser-agent: PerplexityBot\nAllow: /';
+        render();
+      });
+      render();
+    })();
+  </script>
+</body>
+</html>

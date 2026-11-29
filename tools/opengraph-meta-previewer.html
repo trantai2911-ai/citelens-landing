@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Free OpenGraph, Canonical &amp; Google SERP Meta Tag Previewer — CiteLens</title>
+  <meta name="description" content="Preview Google title/description truncation, verify canonical and og:image requirements, and copy clean OpenGraph + Twitter Card HTML tags in one click.">
+  <link rel="canonical" href="https://trantai2911-ai.github.io/citelens-landing/tools/opengraph-meta-previewer.html">
+  <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32x32.png">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Free OpenGraph &amp; Google SERP Meta Tag Previewer — CiteLens">
+  <meta property="og:description" content="Generate and preview SEO meta, canonical, OpenGraph, and Twitter Card HTML tags cleanly.">
+  <meta property="og:url" content="https://trantai2911-ai.github.io/citelens-landing/tools/opengraph-meta-previewer.html">
+  <meta property="og:image" content="https://trantai2911-ai.github.io/citelens-landing/agency-kit-cover.png">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="./tools.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "CiteLens OpenGraph & SERP Meta Previewer",
+    "applicationCategory": "DeveloperApplication",
+    "operatingSystem": "Web",
+    "url": "https://trantai2911-ai.github.io/citelens-landing/tools/opengraph-meta-previewer.html",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+  }
+  </script>
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="../index.html" class="brand"><img src="../favicon-32x32.png" alt="CiteLens" width="28" height="28"><span>CiteLens</span></a>
+      <nav class="nav-links">
+        <a href="./index.html">All Tools</a>
+        <a href="./robots-ai-tester.html">AI robots.txt</a>
+        <a href="./jsonld-schema-generator.html">JSON-LD Generator</a>
+        <a href="./llms-txt-validator.html">llms.txt Validator</a>
+      </nav>
+      <a href="https://buy.polar.sh/polar_cl_tLJ5BNViYs8YKAfuud7l7m6UnMbJ9jZ6mLk6t2wGXD2" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Agency Kit — $29</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="tools-hero">
+      <div class="container">
+        <span class="eyebrow">Google Snippet &amp; Social Cards · Clean Canonical Check</span>
+        <h1>OpenGraph &amp; SERP Meta Tag Previewer</h1>
+        <p>Test your page title, meta description, canonical URL, and <code>og:image</code> before shipping so search engines and social cards render cleanly.</p>
+        <div class="tool-pills">
+          <a href="./robots-ai-tester.html" class="tool-pill">AI robots.txt Tester</a>
+          <a href="./llms-txt-validator.html" class="tool-pill">llms.txt Validator</a>
+          <a href="./jsonld-schema-generator.html" class="tool-pill">JSON-LD Generator</a>
+          <a href="./markdown-obsidian-converter.html" class="tool-pill">Obsidian Markdown</a>
+          <a href="./opengraph-meta-previewer.html" class="tool-pill active">OpenGraph Previewer</a>
+          <a href="./n8n-webhook-json-validator.html" class="tool-pill">n8n JSON Validator</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:10px;">
+      <div class="container">
+        <div class="tool-workspace">
+          <div class="tool-pane">
+            <h2>1. Page Metadata Inputs</h2>
+            <div class="field-row">
+              <label for="ogSite">Site Name</label>
+              <input id="ogSite" type="text" value="CiteLens">
+            </div>
+            <div class="field-row">
+              <label for="ogTitle">Page Title (ideal 35–60 chars)</label>
+              <input id="ogTitle" type="text" value="CiteLens — Audit Any Site for ChatGPT &amp; Perplexity">
+            </div>
+            <div class="field-row">
+              <label for="ogDesc">Meta Description (ideal 120–158 chars)</label>
+              <textarea id="ogDesc" rows="3">Audit 500+ URLs for ChatGPT Search, Perplexity, and Claude readiness with zero-dependency CLI tools and White-Label PDF reports.</textarea>
+            </div>
+            <div class="field-row">
+              <label for="ogUrl">Canonical URL</label>
+              <input id="ogUrl" type="url" value="https://example.com/product">
+            </div>
+            <div class="field-row">
+              <label for="ogImg">Absolute og:image URL (https://...)</label>
+              <input id="ogImg" type="url" value="https://example.com/og-cover.png">
+            </div>
+          </div>
+
+          <div class="tool-pane">
+            <h2>2. SERP Preview &amp; Generated Tags</h2>
+            <div id="ogStatus" class="status-banner status-ok">Checking lengths...</div>
+            <div class="serp-preview">
+              <div id="serpUrl" class="serp-url"></div>
+              <div id="serpTitle" class="serp-title"></div>
+              <div id="serpDesc" class="serp-desc"></div>
+            </div>
+            <pre id="ogHtmlOut" class="code-output" style="min-height:170px;"></pre>
+            <div class="tool-actions">
+              <button type="button" id="copyOgBtn" class="btn btn-primary btn-sm">Copy HTML Meta Tags</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="cta-box">
+          <div>
+            <h3>Audit Missing Canonicals, Relative og:images &amp; AI Bots Across 500+ URLs</h3>
+            <p>Download the <strong>CiteLens GEO Agency Kit ($29)</strong> for the bulk CLI scanner, 10 industry kits, and automated client White-Label PDFs.</p>
+          </div>
+          <a href="https://buy.polar.sh/polar_cl_tLJ5BNViYs8YKAfuud7l7m6UnMbJ9jZ6mLk6t2wGXD2" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Get Agency Kit — $29</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 CiteLens GEO Studio.</p>
+      <div class="footer-links"><a href="./index.html">All 6 Tools</a><a href="../index.html">Home</a><a href="../privacy.html">Privacy</a></div>
+    </div>
+  </footer>
+
+  <script src="./tools-core.js"></script>
+  <script src="./tools-ui.js"></script>
+  <script>
+    (function () {
+      const T = window.CiteLensTools;
+      const UI = window.CiteLensToolUI;
+      const siteEl = document.getElementById('ogSite');
+      const titleEl = document.getElementById('ogTitle');
+      const descEl = document.getElementById('ogDesc');
+      const urlEl = document.getElementById('ogUrl');
+      const imgEl = document.getElementById('ogImg');
+      const statusEl = document.getElementById('ogStatus');
+      const outEl = document.getElementById('ogHtmlOut');
+      let lastHtml = '';
+
+      function render() {
+        const res = T.buildMetaTagBundle({
+          siteName: siteEl.value,
+          title: titleEl.value,
+          description: descEl.value,
+          url: urlEl.value,
+          image: imgEl.value
+        });
+        lastHtml = res.html;
+        statusEl.className = 'status-banner ' + (res.warnings.length === 0 ? 'status-ok' : 'status-warn');
+        statusEl.textContent = res.warnings.length === 0
+          ? 'Optimal lengths (Title: ' + res.titleLength + ' chars, Description: ' + res.descriptionLength + ' chars).'
+          : 'Warnings: ' + res.warnings.join(' ');
+        document.getElementById('serpUrl').textContent = urlEl.value || 'https://example.com/';
+        document.getElementById('serpTitle').textContent = (titleEl.value || '').slice(0, 62);
+        document.getElementById('serpDesc').textContent = (descEl.value || '').slice(0, 160);
+        outEl.textContent = res.html;
+      }
+
+      [siteEl, titleEl, descEl, urlEl, imgEl].forEach(function (el) { el.addEventListener('input', render); });
+      document.getElementById('copyOgBtn').addEventListener('click', function (e) { UI.copyText(lastHtml, e.target); });
+      render();
+    })();
+  </script>
+</body>
+</html>

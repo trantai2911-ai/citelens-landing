@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Free Markdown to Obsidian YAML Frontmatter Converter — Talkdown / CiteLens</title>
+  <meta name="description" content="Clean raw AI chat notes, inject Obsidian YAML frontmatter (title, source, created date, tags), strip UI Copy buttons, and generate clean slug filenames instantly.">
+  <link rel="canonical" href="https://trantai2911-ai.github.io/citelens-landing/tools/markdown-obsidian-converter.html">
+  <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32x32.png">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Free Markdown to Obsidian YAML Frontmatter Converter">
+  <meta property="og:description" content="Format ChatGPT, Claude, or Gemini notes into clean Obsidian vault files with YAML frontmatter.">
+  <meta property="og:url" content="https://trantai2911-ai.github.io/citelens-landing/tools/markdown-obsidian-converter.html">
+  <meta property="og:image" content="https://trantai2911-ai.github.io/citelens-landing/talkdown/icon128.png">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="./tools.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Talkdown Online Markdown to Obsidian YAML Converter",
+    "applicationCategory": "ProductivityApplication",
+    "operatingSystem": "Web",
+    "url": "https://trantai2911-ai.github.io/citelens-landing/tools/markdown-obsidian-converter.html",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+  }
+  </script>
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="../index.html" class="brand"><img src="../favicon-32x32.png" alt="CiteLens" width="28" height="28"><span>CiteLens</span></a>
+      <nav class="nav-links">
+        <a href="./index.html">All Tools</a>
+        <a href="../talkdown/">Talkdown Extension</a>
+        <a href="./robots-ai-tester.html">AI robots.txt</a>
+        <a href="./n8n-webhook-json-validator.html">n8n JSON</a>
+      </nav>
+      <a href="https://buy.polar.sh/polar_cl_QqtiWWS4Pjp1miiz5gfkRqyFKWfTWwXJglgy80GwbSU" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Talkdown Pro — $19</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="tools-hero">
+      <div class="container">
+        <span class="eyebrow">Obsidian PKM Ready · Unicode Slug Safe · Zero Upload</span>
+        <h1>Markdown &rarr; Obsidian YAML Converter</h1>
+        <p>Paste raw AI responses, strip stray <code>Copy code</code> artifacts, add clean YAML frontmatter, and export Unicode-safe filenames like <code>2026-11-29-topic.md</code>.</p>
+        <div class="tool-pills">
+          <a href="./robots-ai-tester.html" class="tool-pill">AI robots.txt Tester</a>
+          <a href="./llms-txt-validator.html" class="tool-pill">llms.txt Validator</a>
+          <a href="./jsonld-schema-generator.html" class="tool-pill">JSON-LD Generator</a>
+          <a href="./markdown-obsidian-converter.html" class="tool-pill active">Obsidian Markdown</a>
+          <a href="./opengraph-meta-previewer.html" class="tool-pill">OpenGraph Previewer</a>
+          <a href="./n8n-webhook-json-validator.html" class="tool-pill">n8n JSON Validator</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:10px;">
+      <div class="container">
+        <div class="tool-workspace">
+          <div class="tool-pane">
+            <h2>1. Raw Notes &amp; Frontmatter</h2>
+            <div class="field-row">
+              <label for="mdTitle">Note Title</label>
+              <input id="mdTitle" type="text" value="API Architecture Notes">
+            </div>
+            <div class="field-row">
+              <label for="mdSource">Source Platform</label>
+              <select id="mdSource">
+                <option value="ChatGPT">ChatGPT</option>
+                <option value="Claude">Claude</option>
+                <option value="Gemini">Gemini</option>
+                <option value="Perplexity">Perplexity</option>
+                <option value="Web Research">Web Research</option>
+              </select>
+            </div>
+            <div class="field-row">
+              <label for="mdTags">Tags (comma separated)</label>
+              <input id="mdTags" type="text" value="architecture, engineering, ai-notes">
+            </div>
+            <div class="field-row">
+              <label for="mdBody">Markdown Body</label>
+              <textarea id="mdBody" rows="9">Copy code
+
+## Caching Strategy
+Use stale-while-revalidate headers at the CDN edge.
+
+Copy
+
+- Keep payloads compact
+- Version cache keys cleanly</textarea>
+            </div>
+          </div>
+
+          <div class="tool-pane">
+            <h2>2. Clean Obsidian Note</h2>
+            <div id="mdMeta" class="status-banner status-ok">Filename: 2026-11-29-api-architecture-notes.md</div>
+            <pre id="mdOut" class="code-output"></pre>
+            <div class="tool-actions">
+              <button type="button" id="copyMdBtn" class="btn btn-primary btn-sm">Copy Markdown</button>
+              <button type="button" id="dlMdBtn" class="btn btn-secondary btn-sm">Download .md File</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="cta-box">
+          <div>
+            <h3>Want 1-Click Export Directly Inside ChatGPT, Claude, Gemini &amp; Perplexity?</h3>
+            <p><strong>Talkdown Pro ($19 Lifetime)</strong> extracts full conversations with KaTeX math, GFM tables, Obsidian YAML, JSON, and print-ready A4 PDF in 1 click—zero copy-pasting.</p>
+          </div>
+          <a href="https://buy.polar.sh/polar_cl_QqtiWWS4Pjp1miiz5gfkRqyFKWfTWwXJglgy80GwbSU" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Get Talkdown Pro — $19</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Talkdown by CiteLens Studio.</p>
+      <div class="footer-links"><a href="./index.html">All 6 Tools</a><a href="../talkdown/">Talkdown Home</a><a href="../talkdown/privacy.html">Privacy</a></div>
+    </div>
+  </footer>
+
+  <script src="./tools-core.js"></script>
+  <script src="./tools-ui.js"></script>
+  <script>
+    (function () {
+      const T = window.CiteLensTools;
+      const UI = window.CiteLensToolUI;
+      const titleEl = document.getElementById('mdTitle');
+      const sourceEl = document.getElementById('mdSource');
+      const tagsEl = document.getElementById('mdTags');
+      const bodyEl = document.getElementById('mdBody');
+      const metaEl = document.getElementById('mdMeta');
+      const outEl = document.getElementById('mdOut');
+      let lastRes = { filename: 'note.md', markdown: '' };
+
+      function render() {
+        lastRes = T.convertMarkdownToObsidian({
+          title: titleEl.value,
+          source: sourceEl.value,
+          tags: tagsEl.value,
+          body: bodyEl.value
+        });
+        metaEl.textContent = 'File: ' + lastRes.filename + ' | Words: ' + lastRes.words + ' | ~' + lastRes.estTokens + ' tokens';
+        outEl.textContent = lastRes.markdown;
+      }
+
+      [titleEl, sourceEl, tagsEl, bodyEl].forEach(function (el) {
+        el.addEventListener('input', render);
+        el.addEventListener('change', render);
+      });
+      document.getElementById('copyMdBtn').addEventListener('click', function (e) { UI.copyText(lastRes.markdown, e.target); });
+      document.getElementById('dlMdBtn').addEventListener('click', function () { UI.downloadFile(lastRes.filename, lastRes.markdown, 'text/markdown;charset=utf-8'); });
+      render();
+    })();
+  </script>
+</body>
+</html>
