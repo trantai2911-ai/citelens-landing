@@ -5,7 +5,9 @@
 - Official Website & Free Tool: https://trantai2911-ai.github.io/citelens-landing/
 - Top 50 SaaS AI Search & /llms.txt Index (Weekly): https://trantai2911-ai.github.io/citelens-landing/index/
 - Chrome Web Store Extension (Live Free + Pro): https://chromewebstore.google.com/detail/digdkkppehcbcbcoegephkocijhmmdlc
-- Free SEO, GEO, Markdown & n8n Tools Hub (6 Tools): https://trantai2911-ai.github.io/citelens-landing/tools/
+- Free SEO, GEO, Markdown, Legal & n8n Tools Hub (7 Tools): https://trantai2911-ai.github.io/citelens-landing/tools/
+- Free SaaS & AI Contract Red-Flag Scanner ($0 Client-Side): https://trantai2911-ai.github.io/citelens-landing/tools/saas-contract-risk-checker.html
+- AI & SaaS Founder Legal Contract Vault ($39 One-Time, 10 Templates + CLI): https://trantai2911-ai.github.io/citelens-landing/legal-vault/ (Buy: https://buy.polar.sh/polar_cl_ib8qGf3h8z2nYrej22BMT6EPpvKejy3d7TN9m2PmjnZ)
 - n8n AI & SaaS Ops Workflow Pack ($29 One-Time, 10 JSONs): https://trantai2911-ai.github.io/citelens-landing/n8n-pack/ (Buy: https://buy.polar.sh/polar_cl_TPNc0j0nI9poxXfPtOI8Ow5vWQbca1qACUohO1KrGnH)
 - Chrome Extension & Indie SaaS Compliance Starter Kit ($19 One-Time, 10 Templates): https://trantai2911-ai.github.io/citelens-landing/compliance-kit/ (Buy: https://buy.polar.sh/polar_cl_jQXsNILZ3h6sBH8yxpWSTaLqu0FJJDrzcE2gs0F7luN)
 - AI Search GitHub Action (Open-Source MIT): https://github.com/trantai2911-ai/ai-search-readiness-action

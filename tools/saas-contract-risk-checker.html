@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Free SaaS &amp; AI Contract Red-Flag Scanner — CiteLens Legal Tools</title>
+  <meta name="description" content="Scan any B2B SaaS MSA, AI Wrapper Terms of Service, or Contractor Agreement locally in your browser for 12 commercial &amp; AI legal red flags (unlimited liability, AI training grabs, silent auto-renewals).">
+  <link rel="canonical" href="https://trantai2911-ai.github.io/citelens-landing/tools/saas-contract-risk-checker.html">
+  <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32x32.png">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="./tools.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Free SaaS & AI Contract Red-Flag Scanner",
+    "applicationCategory": "BusinessApplication",
+    "operatingSystem": "Web",
+    "url": "https://trantai2911-ai.github.io/citelens-landing/tools/saas-contract-risk-checker.html",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+    "description": "Zero-signup client-side scanner checking SaaS, AI wrapper, and freelance contracts for 12 legal red flags and missing liability/AI safeguards. Educational diagnostic only."
+  }
+  </script>
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="../index.html" class="brand"><img src="../favicon-32x32.png" alt="CiteLens" width="28" height="28"><span>CiteLens</span></a>
+      <nav class="nav-links">
+        <a href="./index.html" style="color:var(--accent);">Free Tools (7)</a>
+        <a href="../legal-vault/">Legal Vault ($39)</a>
+        <a href="../compliance-kit/">Compliance Kit ($19)</a>
+        <a href="../n8n-pack/">n8n Pack ($29)</a>
+      </nav>
+      <a href="../legal-vault/" class="btn btn-primary btn-sm">Get 10 Contract Templates — $39</a>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <div class="tool-header">
+        <a href="./index.html" style="color:var(--accent);font-size:13px;font-weight:600;">&larr; All 7 Free Tools</a>
+        <h1>SaaS &amp; AI Contract Red-Flag Scanner</h1>
+        <p style="color:var(--muted);max-width:740px;">Paste any SaaS Terms of Service, AI Wrapper contract, Freelance MSA, or NDA below. Scans <strong>100% locally in your browser</strong> for 12 common commercial &amp; AI traps before you sign or publish. <em>Educational check only — not legal advice.</em></p>
+      </div>
+
+      <div class="tool-box">
+        <div style="display:flex;gap:10px;flex-wrap:wrap;margin-bottom:12px;">
+          <button type="button" id="sampleRisky" class="btn btn-secondary btn-sm">Load Risky AI SaaS Sample</button>
+          <button type="button" id="sampleClean" class="btn btn-secondary btn-sm">Load Clean B2B MSA Sample</button>
+          <button type="button" id="clearBtn" class="btn btn-secondary btn-sm">Clear</button>
+        </div>
+
+        <label for="contractInput">Paste Contract / Terms / SOW Text</label>
+        <textarea id="contractInput" rows="10" placeholder="Paste contract clauses here — nothing leaves your browser..."></textarea>
+
+        <div style="display:flex;gap:12px;align-items:center;margin-top:14px;flex-wrap:wrap;">
+          <button type="button" id="scanBtn" class="btn btn-primary">Scan 12 Red Flags &rarr;</button>
+          <button type="button" id="copyMdBtn" class="btn btn-secondary btn-sm" style="display:none;">Copy Markdown Audit Report</button>
+        </div>
+
+        <div id="resultArea" class="output-panel" style="display:none;"></div>
+      </div>
+
+      <div class="cta-banner">
+        <div>
+          <strong>Found missing clauses or high-risk wording?</strong><br>
+          <span>Download 10 clean, attorney-structured SaaS &amp; AI contract templates + instant placeholder-filler CLI ($39 one-time).</span>
+        </div>
+        <div style="display:flex;gap:10px;flex-wrap:wrap;">
+          <a href="../legal-vault/" class="btn btn-primary btn-sm">Get Legal Contract Vault — $39</a>
+          <a href="../compliance-kit/" class="btn btn-secondary btn-sm">Privacy &amp; CWS Kit — $19</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>Educational contract heuristic scanner &bull; Runs 100% client-side with zero uploads &bull; <a href="../privacy.html" style="color:var(--accent);">Privacy Policy</a></p>
+    </div>
+  </footer>
+
+  <script type="module">
+    import { analyzeContractText } from './contract-risk-core.mjs';
+
+    const input = document.getElementById('contractInput');
+    const resultArea = document.getElementById('resultArea');
+    const copyMdBtn = document.getElementById('copyMdBtn');
+    let latestMd = '';
+
+    const RISKY_SAMPLE = `MASTER SERVICE TERMS
+By uploading prompts or files, Customer grants Vendor an irrevocable, perpetual, worldwide royalty-free license to train AI models using customer data.
+Vendor may modify pricing at any time without notice. All sales are strictly final even if defective.
+Customer accepts unlimited liability and agrees to indemnify and hold harmless Vendor from any and all claims whatsoever.
+This contract shall auto renew 60 days prior to expiration and Customer may not terminate prior to expiration.`;
+
+    const CLEAN_SAMPLE = `B2B SAAS MASTER SUBSCRIPTION AGREEMENT
+Governed by the laws of Singapore with exclusive venue in Singapore.
+Customer retains ownership of all Inputs and Outputs. AI outputs are probabilistic and require human verification before production reliance.
+Under our limitation of liability, aggregate liability is capped at total subscription fees paid in the trailing 12 months.
+Subscriptions renew unless canceled at least 3 business days before renewal via billing portal.`;
+
+    function escapeHtml(str) {
+      return String(str).replace(/[&<>"']/g, (ch) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch]));
+    }
+
+    function renderScan() {
+      const res = analyzeContractText(input.value);
+      resultArea.style.display = 'block';
+      if (res.wordCount === 0) {
+        resultArea.innerHTML = `<p style="color:#f59e0b;">${escapeHtml(res.summary)}</p>`;
+        copyMdBtn.style.display = 'none';
+        return;
+      }
+
+      const color = res.score >= 90 ? '#22c55e' : res.score >= 75 ? '#38bdf8' : res.score >= 55 ? '#f59e0b' : '#ef4444';
+      const findingsHtml = res.findings.length
+        ? res.findings.map((f) => `
+          <div style="border:1px solid rgba(255,255,255,0.12);border-radius:10px;padding:12px;margin-top:10px;background:rgba(15,23,42,0.5);">
+            <div style="display:flex;justify-content:space-between;gap:8px;align-items:center;">
+              <strong>${escapeHtml(f.title)}</strong>
+              <span class="badge ${f.severity === 'high' ? 'badge-fail' : f.severity === 'medium' ? 'badge-warn' : 'badge-ok'}">${escapeHtml(f.severity.toUpperCase())} (-${f.penalty})</span>
+            </div>
+            <p style="color:#fca5a5;font-size:13px;margin:6px 0;">Matched phrase: <code>${escapeHtml(f.excerpt)}</code></p>
+            <p style="color:var(--muted);font-size:13px;margin:0;">Fix: ${escapeHtml(f.remediation)}</p>
+          </div>
+        `).join('')
+        : '<p style="color:#22c55e;margin-top:8px;">No matched red-flag traps across all 12 rules.</p>';
+
+      const missingHtml = res.missingSafeguards.length
+        ? `<div style="margin-top:14px;"><strong>Missing Recommended Safeguards:</strong><ul style="margin:6px 0 0 18px;color:#fbbf24;">${res.missingSafeguards.map((m) => `<li>${escapeHtml(m)}</li>`).join('')}</ul></div>`
+        : '';
+
+      resultArea.innerHTML = `
+        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;padding-bottom:12px;border-bottom:1px solid rgba(255,255,255,0.1);">
+          <div>
+            <div style="font-size:12px;color:var(--muted);">CONTRACT HYGIENE SCORE (${res.wordCount} words scanned)</div>
+            <div style="font-size:28px;font-weight:800;color:${color};">${res.score}/100 &middot; Grade ${escapeHtml(res.grade)}</div>
+          </div>
+          <div style="color:var(--muted);font-size:14px;">${escapeHtml(res.summary)}</div>
+        </div>
+        ${findingsHtml}
+        ${missingHtml}
+      `;
+
+      latestMd = `# SaaS Contract Red-Flag Scan\n- Score: ${res.score}/100 (${res.grade})\n- Words: ${res.wordCount}\n\n## Red Flags (${res.findings.length})\n` +
+        (res.findings.map((f) => `- **[${f.severity.toUpperCase()}] ${f.title}** (\`${f.excerpt}\`) — ${f.remediation}`).join('\n') || '- None') +
+        (res.missingSafeguards.length ? `\n\n## Missing Safeguards\n${res.missingSafeguards.map((m) => `- ${m}`).join('\n')}` : '') +
+        '\n\n_Scanned locally with CiteLens Free Tools — Educational diagnostic only (not legal advice)._';
+      copyMdBtn.style.display = 'inline-flex';
+    }
+
+    document.getElementById('scanBtn').addEventListener('click', renderScan);
+    document.getElementById('sampleRisky').addEventListener('click', () => { input.value = RISKY_SAMPLE; renderScan(); });
+    document.getElementById('sampleClean').addEventListener('click', () => { input.value = CLEAN_SAMPLE; renderScan(); });
+    document.getElementById('clearBtn').addEventListener('click', () => { input.value = ''; resultArea.style.display = 'none'; copyMdBtn.style.display = 'none'; });
+    copyMdBtn.addEventListener('click', async () => {
+      await navigator.clipboard.writeText(latestMd);
+      copyMdBtn.textContent = 'Copied Markdown!';
+      setTimeout(() => { copyMdBtn.textContent = 'Copy Markdown Audit Report'; }, 1600);
+    });
+  </script>
+</body>
+</html>
