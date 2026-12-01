@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Free Web3, Token &amp; dApp Legal Red-Flag Scanner — CiteLens Legal Tools</title>
+  <meta name="description" content="Scan any Web3 dApp Terms, Token pitch, Whitepaper, KOL brief, or DAO grant locally in your browser for 12 Howey, MiCA, OFAC sanctions, custody &amp; smart-contract red flags.">
+  <link rel="canonical" href="https://trantai2911-ai.github.io/citelens-landing/tools/web3-token-risk-checker.html">
+  <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32x32.png">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="./tools.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Free Web3, Token & dApp Legal Red-Flag Scanner",
+    "applicationCategory": "BusinessApplication",
+    "operatingSystem": "Web",
+    "url": "https://trantai2911-ai.github.io/citelens-landing/tools/web3-token-risk-checker.html",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+    "description": "Zero-signup client-side Web3 scanner checking token pitches, dApp Terms, DAO grants, and KOL briefs for 12 Howey, MiCA, OFAC, and custody traps. Educational diagnostic only."
+  }
+  </script>
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="../index.html" class="brand"><img src="../favicon-32x32.png" alt="CiteLens" width="28" height="28"><span>CiteLens</span></a>
+      <nav class="nav-links">
+        <a href="./index.html" style="color:var(--accent);">Free Tools (8)</a>
+        <a href="../web3-legal-vault/">Web3 Vault ($49)</a>
+        <a href="../legal-vault/">SaaS Vault ($39)</a>
+        <a href="../compliance-kit/">Compliance Kit ($19)</a>
+      </nav>
+      <a href="../web3-legal-vault/" class="btn btn-primary btn-sm">Web3 Legal Vault — $49</a>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <div class="tool-header">
+        <a href="./index.html" style="color:var(--accent);font-size:13px;font-weight:600;">&larr; All 8 Free Tools</a>
+        <h1>Web3, Token &amp; dApp Legal Red-Flag Scanner</h1>
+        <p style="color:var(--muted);max-width:760px;">Paste any dApp Terms of Use, token presale pitch, KOL campaign brief, or DAO contributor grant below. Scans <strong>100% locally in your browser</strong> for 12 Howey, MiCA, OFAC sanctions, GDPR immutability &amp; custody traps before TGE. <em>Educational check only — not legal advice.</em></p>
+      </div>
+
+      <div class="tool-box">
+        <div style="display:flex;gap:10px;flex-wrap:wrap;margin-bottom:12px;">
+          <button type="button" id="sampleRisky" class="btn btn-secondary btn-sm">Load Risky Token Presale Sample</button>
+          <button type="button" id="sampleClean" class="btn btn-secondary btn-sm">Load Clean Non-Custodial dApp Sample</button>
+          <button type="button" id="clearBtn" class="btn btn-secondary btn-sm">Clear</button>
+        </div>
+
+        <label for="web3Input">Paste dApp Terms / Token Copy / Whitepaper / DAO Brief</label>
+        <textarea id="web3Input" rows="10" placeholder="Paste Web3 terms, token marketing copy, or grant text here — nothing leaves your browser..."></textarea>
+
+        <div style="display:flex;gap:12px;align-items:center;margin-top:14px;flex-wrap:wrap;">
+          <button type="button" id="scanBtn" class="btn btn-primary">Scan 12 Web3 Red Flags &rarr;</button>
+          <button type="button" id="copyMdBtn" class="btn btn-secondary btn-sm" style="display:none;">Copy Markdown Audit Report</button>
+        </div>
+
+        <div id="resultArea" class="output-panel" style="display:none;"></div>
+      </div>
+
+      <div class="cta-banner">
+        <div>
+          <strong>Shipping a Solana / EVM dApp, DAO grant, or token launch?</strong><br>
+          <span>Get 10 Web3 legal starter templates + MiCA/Howey readiness checklist + CLI ($49), or bundle all 5 Founder Kits for $79.</span>
+        </div>
+        <div style="display:flex;gap:10px;flex-wrap:wrap;">
+          <a href="../web3-legal-vault/" class="btn btn-primary btn-sm">Web3 Legal Vault — $49</a>
+          <a href="../web3-legal-vault/#mega-bundle" class="btn btn-secondary btn-sm">5-Kit Mega Bundle — $79</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>Educational Web3 heuristic scanner &bull; Runs 100% client-side with zero uploads &bull; <a href="../privacy.html" style="color:var(--accent);">Privacy Policy</a></p>
+    </div>
+  </footer>
+
+  <script type="module">
+    import { analyzeWeb3Text } from './web3-risk-core.mjs';
+
+    const input = document.getElementById('web3Input');
+    const resultArea = document.getElementById('resultArea');
+    const copyMdBtn = document.getElementById('copyMdBtn');
+    let latestMd = '';
+
+    const RISKY_SAMPLE = `ALPHA TOKEN PRESALE BRIEF
+Invest in our token early for 100x potential and guaranteed APY with passive income!
+We custody your private keys for seamless staking, and our audit guarantees zero bugs (100% hack-proof).
+Use a VPN to access restricted pools — no OFAC or geo blocking required.`;
+
+    const CLEAN_SAMPLE = `NON-CUSTODIAL PROTOCOL INTERFACE TERMS
+Meridian Protocol provides a purely non-custodial software interface for self-hosted wallets.
+Token utility does not constitute financial, investment, or legal advice, and has no profit expectation.
+Users represent they are not located in any OFAC sanctioned jurisdiction.
+Under our limitation of liability, aggregate liability is capped at $100 USD.`;
+
+    function escapeHtml(str) {
+      return String(str).replace(/[&<>"']/g, (ch) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch]));
+    }
+
+    function renderScan() {
+      const res = analyzeWeb3Text(input.value);
+      resultArea.style.display = 'block';
+      if (res.wordCount === 0) {
+        resultArea.innerHTML = `<p style="color:#f59e0b;">${escapeHtml(res.summary)}</p>`;
+        copyMdBtn.style.display = 'none';
+        return;
+      }
+
+      const color = res.score >= 90 ? '#22c55e' : res.score >= 75 ? '#38bdf8' : res.score >= 55 ? '#f59e0b' : '#ef4444';
+      const findingsHtml = res.findings.length
+        ? res.findings.map((f) => `
+          <div style="border:1px solid rgba(255,255,255,0.12);border-radius:10px;padding:12px;margin-top:10px;background:rgba(15,23,42,0.5);">
+            <div style="display:flex;justify-content:space-between;gap:8px;align-items:center;">
+              <strong>${escapeHtml(f.title)}</strong>
+              <span class="badge ${f.severity === 'high' ? 'badge-fail' : f.severity === 'medium' ? 'badge-warn' : 'badge-ok'}">${escapeHtml(f.severity.toUpperCase())} (-${f.penalty})</span>
+            </div>
+            <p style="color:#fca5a5;font-size:13px;margin:6px 0;">Matched phrase: <code>${escapeHtml(f.excerpt)}</code></p>
+            <p style="color:var(--muted);font-size:13px;margin:0;">Fix: ${escapeHtml(f.remediation)}</p>
+          </div>
+        `).join('')
+        : '<p style="color:#22c55e;margin-top:8px;">No matched red-flag traps across all 12 Web3 compliance rules.</p>';
+
+      const missingHtml = res.missingSafeguards.length
+        ? `<div style="margin-top:14px;"><strong>Missing Recommended Safeguards:</strong><ul style="margin:6px 0 0 18px;color:#fbbf24;">${res.missingSafeguards.map((m) => `<li>${escapeHtml(m)}</li>`).join('')}</ul></div>`
+        : '';
+
+      resultArea.innerHTML = `
+        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;padding-bottom:12px;border-bottom:1px solid rgba(255,255,255,0.1);">
+          <div>
+            <div style="font-size:12px;color:var(--muted);">WEB3 COMPLIANCE HYGIENE SCORE (${res.wordCount} words scanned)</div>
+            <div style="font-size:28px;font-weight:800;color:${color};">${res.score}/100 &middot; Grade ${escapeHtml(res.grade)}</div>
+          </div>
+          <div style="color:var(--muted);font-size:14px;">${escapeHtml(res.summary)}</div>
+        </div>
+        ${findingsHtml}
+        ${missingHtml}
+      `;
+
+      latestMd = `# Web3 Legal Red-Flag Scan\n- Score: ${res.score}/100 (${res.grade})\n- Words: ${res.wordCount}\n\n## Red Flags (${res.findings.length})\n` +
+        (res.findings.map((f) => `- **[${f.severity.toUpperCase()}] ${f.title}** (\`${f.excerpt}\`) — ${f.remediation}`).join('\n') || '- None') +
+        (res.missingSafeguards.length ? `\n\n## Missing Safeguards\n${res.missingSafeguards.map((m) => `- ${m}`).join('\n')}` : '') +
+        '\n\n_Scanned locally with CiteLens Free Tools — Educational diagnostic only (not legal advice)._';
+      copyMdBtn.style.display = 'inline-flex';
+    }
+
+    document.getElementById('scanBtn').addEventListener('click', renderScan);
+    document.getElementById('sampleRisky').addEventListener('click', () => { input.value = RISKY_SAMPLE; renderScan(); });
+    document.getElementById('sampleClean').addEventListener('click', () => { input.value = CLEAN_SAMPLE; renderScan(); });
+    document.getElementById('clearBtn').addEventListener('click', () => { input.value = ''; resultArea.style.display = 'none'; copyMdBtn.style.display = 'none'; });
+    copyMdBtn.addEventListener('click', async () => {
+      await navigator.clipboard.writeText(latestMd);
+      copyMdBtn.textContent = 'Copied Markdown!';
+      setTimeout(() => { copyMdBtn.textContent = 'Copy Markdown Audit Report'; }, 1800);
+    });
+  </script>
+</body>
+</html>

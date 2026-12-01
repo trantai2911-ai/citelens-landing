@@ -2,327 +2,347 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://trantai2911-ai.github.io/citelens-landing/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://trantai2911-ai.github.io/citelens-landing/index/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.95</priority>
   </url>
   <url>
     <loc>https://trantai2911-ai.github.io/citelens-landing/tools/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://trantai2911-ai.github.io/citelens-landing/tools/robots-ai-tester.html</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://trantai2911-ai.github.io/citelens-landing/tools/llms-txt-validator.html</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://trantai2911-ai.github.io/citelens-landing/tools/jsonld-schema-generator.html</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://trantai2911-ai.github.io/citelens-landing/tools/markdown-obsidian-converter.html</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://trantai2911-ai.github.io/citelens-landing/tools/opengraph-meta-previewer.html</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://trantai2911-ai.github.io/citelens-landing/tools/n8n-webhook-json-validator.html</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.85</priority>
   </url>
   <url>
+    <loc>https://trantai2911-ai.github.io/citelens-landing/tools/saas-contract-risk-checker.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://trantai2911-ai.github.io/citelens-landing/tools/web3-token-risk-checker.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://trantai2911-ai.github.io/citelens-landing/web3-legal-vault/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://trantai2911-ai.github.io/citelens-landing/legal-vault/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
     <loc>https://trantai2911-ai.github.io/citelens-landing/n8n-pack/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://trantai2911-ai.github.io/citelens-landing/compliance-kit/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://trantai2911-ai.github.io/citelens-landing/talkdown/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://trantai2911-ai.github.io/citelens-landing/talkdown/privacy.html</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.4</priority>
   </url>
   <url>
     <loc>https://trantai2911-ai.github.io/citelens-landing/privacy.html</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.4</priority>
   </url>
   <url>
     <loc>https://trantai2911-ai.github.io/citelens-landing/terms.html</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.4</priority>
   </url>
   <url>
     <loc>https://trantai2911-ai.github.io/citelens-landing/index/beehiiv-com.html</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://trantai2911-ai.github.io/citelens-landing/index/buttondown-com.html</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://trantai2911-ai.github.io/citelens-landing/index/cal-com.html</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://trantai2911-ai.github.io/citelens-landing/index/checklyhq-com.html</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://trantai2911-ai.github.io/citelens-landing/index/cloudflare-com.html</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://trantai2911-ai.github.io/citelens-landing/index/cursor-com.html</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://trantai2911-ai.github.io/citelens-landing/index/fly-io.html</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://trantai2911-ai.github.io/citelens-landing/index/framer-com.html</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://trantai2911-ai.github.io/citelens-landing/index/gumroad-com.html</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://trantai2911-ai.github.io/citelens-landing/index/make-com.html</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://trantai2911-ai.github.io/citelens-landing/index/n8n-io.html</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://trantai2911-ai.github.io/citelens-landing/index/notion-so.html</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://trantai2911-ai.github.io/citelens-landing/index/posthog-com.html</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://trantai2911-ai.github.io/citelens-landing/index/railway-com.html</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://trantai2911-ai.github.io/citelens-landing/index/render-com.html</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://trantai2911-ai.github.io/citelens-landing/index/resend-com.html</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://trantai2911-ai.github.io/citelens-landing/index/sentry-io.html</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://trantai2911-ai.github.io/citelens-landing/index/simpleanalytics-com.html</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://trantai2911-ai.github.io/citelens-landing/index/stripe-com.html</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://trantai2911-ai.github.io/citelens-landing/index/supabase-com.html</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://trantai2911-ai.github.io/citelens-landing/index/tally-so.html</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://trantai2911-ai.github.io/citelens-landing/index/typeform-com.html</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://trantai2911-ai.github.io/citelens-landing/index/vercel-com.html</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://trantai2911-ai.github.io/citelens-landing/index/zapier-com.html</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://trantai2911-ai.github.io/citelens-landing/index/loom-com.html</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://trantai2911-ai.github.io/citelens-landing/index/dub-co.html</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://trantai2911-ai.github.io/citelens-landing/index/cronitor-io.html</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://trantai2911-ai.github.io/citelens-landing/index/github-com.html</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://trantai2911-ai.github.io/citelens-landing/index/helpscout-com.html</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://trantai2911-ai.github.io/citelens-landing/index/linear-app.html</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://trantai2911-ai.github.io/citelens-landing/index/shopify-com.html</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://trantai2911-ai.github.io/citelens-landing/index/datadoghq-com.html</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://trantai2911-ai.github.io/citelens-landing/index/backlinko-com.html</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://trantai2911-ai.github.io/citelens-landing/index/basecamp-com.html</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://trantai2911-ai.github.io/citelens-landing/index/crisp-chat.html</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://trantai2911-ai.github.io/citelens-landing/index/ghost-org.html</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://trantai2911-ai.github.io/citelens-landing/index/gitlab-com.html</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://trantai2911-ai.github.io/citelens-landing/index/moz-com.html</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://trantai2911-ai.github.io/citelens-landing/index/plausible-io.html</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://trantai2911-ai.github.io/citelens-landing/index/webflow-com.html</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://trantai2911-ai.github.io/citelens-landing/index/airtable-com.html</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://trantai2911-ai.github.io/citelens-landing/index/anthropic-com.html</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://trantai2911-ai.github.io/citelens-landing/index/betterstack-com.html</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://trantai2911-ai.github.io/citelens-landing/index/huggingface-co.html</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://trantai2911-ai.github.io/citelens-landing/index/miro-com.html</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://trantai2911-ai.github.io/citelens-landing/index/openai-com.html</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://trantai2911-ai.github.io/citelens-landing/index/paddle-com.html</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://trantai2911-ai.github.io/citelens-landing/index/figma-com.html</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://trantai2911-ai.github.io/citelens-landing/index/brevo-com.html</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://trantai2911-ai.github.io/citelens-landing/index/perplexity-ai.html</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.7</priority>
   </url>
 </urlset>
