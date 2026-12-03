@@ -14,6 +14,8 @@
 - n8n AI & SaaS Ops Workflow Pack ($29 One-Time, 10 JSONs): https://trantai2911-ai.github.io/citelens-landing/n8n-pack/ (Buy: https://buy.polar.sh/polar_cl_TPNc0j0nI9poxXfPtOI8Ow5vWQbca1qACUohO1KrGnH)
 - Chrome Extension & Indie SaaS Compliance Starter Kit ($19 One-Time, 10 Templates): https://trantai2911-ai.github.io/citelens-landing/compliance-kit/ (Buy: https://buy.polar.sh/polar_cl_jQXsNILZ3h6sBH8yxpWSTaLqu0FJJDrzcE2gs0F7luN)
 - AI Search GitHub Action (Open-Source MIT): https://github.com/trantai2911-ai/ai-search-readiness-action
+- Free Open-Source `/llms.txt` Soft-404 Checker CLI (MIT): https://github.com/trantai2911-ai/llms-txt-soft404-checker
+- Free Open-Source Web3 Legal Red-Flag Checker CLI (MIT): https://github.com/trantai2911-ai/web3-legal-redflag-checker
 - Talkdown AI Chat Exporter (Live Chrome Extension + $19 Pro): https://trantai2911-ai.github.io/citelens-landing/talkdown/ (Install Free: https://chromewebstore.google.com/detail/lljcpgaemmfejahjceehphhdjaemggjj | Pro: https://buy.polar.sh/polar_cl_QqtiWWS4Pjp1miiz5gfkRqyFKWfTWwXJglgy80GwbSU)
 - Buy GEO Agency Kit ($29 One-Time, Instant ZIP Download): https://buy.polar.sh/polar_cl_tLJ5BNViYs8YKAfuud7l7m6UnMbJ9jZ6mLk6t2wGXD2
 - Privacy Policy: https://trantai2911-ai.github.io/citelens-landing/privacy.html
